@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="موقع تعليم اللغة العربية للجميع مع الأستاذ مصطفى محمود. دروس وشروحات لغير الناطقين بالعربية.">
+    <title>Arabic for All | العربية للجميع</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-book-open"></i>
+                <span>Arabic for All</span>
+            </a>
+            <div class="theme-toggle" id="theme-toggle" style="margin-left: 1rem; cursor: pointer; font-size: 1.2rem;">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">الرئيسية</a></li>
+                    <li><a href="#tutorials">شروحات</a></li>
+                    <li><a href="#courses">كورسات</a></li>
+                    <li><a href="#resources">مكتبة الطالب</a></li>
+
+                    <li><a href="#booking">حجز دروس أونلاين</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content fade-in">
+                <span
+                    style="color: var(--primary-color); font-weight: 700; display: block; margin-bottom: 0.5rem;">أهلاً
+                    بكم في</span>
+                <h1 class="hero-title">Arabic for All</h1>
+                <h2 style="font-size: 1.5rem; margin-bottom: 1rem; color: #475569;">مع الأستاذ مصطفى محمود</h2>
+                <p class="hero-subtitle">
+                    نتعلم العربية بشغف وإتقان. دروس مخصصة لجميع المستويات ولغير الناطقين باللغة العربية.
+                    ابدأ رحلتك في تعلم لغة الضاد اليوم بأسلوب عصري وممتع.
+                </p>
+                <div class="hero-btns">
+                    <a href="https://youtube.com/channel/UCNpKF8v4zKUcC-LeOqfocPw" target="_blank"
+                        class="btn btn-primary">
+                        <i class="fab fa-youtube"></i> قناتنا على يوتيوب
+                    </a>
+                    <a href="#courses" class="btn btn-outline">تصفح الكتب</a>
+                </div>
+            </div>
+            <div class="hero-image fade-in" style="animation-delay: 0.2s;">
+                <img src="images/hero_logo.jpg" alt="مصطفى محمود - معلم اللغة العربية">
+            </div>
+        </div>
+    </section>
+
+    <!-- Tutorials Section -->
+    <section id="tutorials">
+        <h2 class="section-title">شروحات مختارة</h2>
+        <div class="tutorials-grid">
+            <!-- Tutorial Item 1 -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <img src="images/course.png" alt="شرح قواعد النحو">
+                    <div class="play-icon"><i class="fas fa-play"></i></div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">تعلم أساسيات النحو العربي في 10 دقائق</h3>
+                    <span style="color: #64748b; font-size: 0.9rem;"><i class="far fa-clock"></i> 10:25</span>
+                </div>
+            </div>
+
+            <!-- Tutorial Item 2 -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <img src="images/course.png" alt="المحادثة العربية">
+                    <div class="play-icon"><i class="fas fa-play"></i></div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">كيف تتحدث العربية بطلاقة؟ نصائح ذهبية</h3>
+                    <span style="color: #64748b; font-size: 0.9rem;"><i class="far fa-clock"></i> 15:40</span>
+                </div>
+            </div>
+
+            <!-- Tutorial Item 3 -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <img src="images/course.png" alt="الحروف العربية">
+                    <div class="play-icon"><i class="fas fa-play"></i></div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">شرح مخارج الحروف لغير الناطقين</h3>
+                    <span style="color: #64748b; font-size: 0.9rem;"><i class="far fa-clock"></i> 12:15</span>
+                </div>
+            </div>
+
+            <!-- Add more tutorial items here easily -->
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="bg-alternate">
+        <h2 class="section-title">الكورسات المتاحة</h2>
+        <div class="courses-container">
+            <!-- Course 1 -->
+            <div class="course-card">
+                <div class="course-image">
+                    <img src="images/course.png" alt="العربية للمبتدئين">
+                </div>
+                <div class="course-content">
+                    <h3 class="course-title">العربية للمبتدئين</h3>
+                    <p></p>تحميل كتب تعلم اللغة العربية من الصفر حتي الاتقان</p>
+                    <div class="course-btn">
+                        <button class="btn btn-primary" onclick="window.location.href='#booking'">تحميل</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 2 -->
+            <div class="course-card">
+                <div class="course-image">
+                    <img src="images/course.png" alt="المحادثة المتقدمة">
+                </div>
+                <div class="course-content">
+                    <h3 class="course-title">المحادثة المتقدمة</h3>
+                    <p class="course-desc">طور مهاراتك في التحدث والنقاش في مواضيع مختلفة بثقة وطلاقة.</p>
+                    <div class="course-btn">
+                        <button class="btn btn-primary" onclick="window.location.href='#booking'">احجز الآن</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 3 -->
+            <div class="course-card">
+                <div class="course-image">
+                    <img src="images/course.png" alt="النحو والصرف">
+                </div>
+                <div class="course-content">
+                    <h3 class="course-title">إتقان النحو والصرف</h3>
+                    <p class="course-desc">شرح مبسط وعميق لقواعد اللغة العربية لضبط اللسان والكتابة.</p>
+                    <div class="course-btn">
+                        <button class="btn btn-primary" onclick="window.location.href='#booking'">احجز الآن</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources">
+        <h2 class="section-title">مكتبة الطالب</h2>
+
+        <div class="resource-categories-container">
+            <!-- Category 1: Non-Native Speakers -->
+            <div class="category-block">
+                <h3 class="category-title" style="color: var(--primary-color);">1. كتب تعلم العربية للناطقين بغيرها</h3>
+                <div class="category-grid">
+                    <!-- Book 1 -->
+                    <div class="video-card resource-card">
+                        <div style="color: #10b981; margin-bottom: 1rem;">
+                            <i class="fas fa-book" style="font-size: 2rem;"></i>
+                            <i class="fas fa-pen-fancy" style="font-size: 1.2rem; margin-right: 5px;"></i>
+                        </div>
+                        <h3 class="video-title">العربية بين يديك</h3>
+                        <p class="card-subtitle request-subtitle">الكتاب الأول</p>
+                        <a href="downloads/كتب العربية بين يديك/الكتاب1.pdf" download class="btn btn-outline"
+                            style="color: #10b981; border-color: #10b981;">
+                            <i class="fas fa-download"></i> تحميل
+                        </a>
+                    </div>
+                    <!-- Book 2 -->
+                    <div class="video-card resource-card">
+                        <div style="color: #10b981; margin-bottom: 1rem;">
+                            <i class="fas fa-book" style="font-size: 2rem;"></i>
+                            <i class="fas fa-pen-fancy" style="font-size: 1.2rem; margin-right: 5px;"></i>
+                        </div>
+                        <h3 class="video-title">العربية بين يديك</h3>
+                        <p class="card-subtitle request-subtitle">الكتاب الثاني</p>
+                        <a href="downloads/كتب العربية بين يديك/الكتاب2.pdf" download class="btn btn-outline"
+                            style="color: #10b981; border-color: #10b981;">
+                            <i class="fas fa-download"></i> تحميل
+                        </a>
+                    </div>
+                    <!-- Book 3 -->
+                    <div class="video-card resource-card">
+                        <div style="color: #10b981; margin-bottom: 1rem;">
+                            <i class="fas fa-book" style="font-size: 2rem;"></i>
+                            <i class="fas fa-pen-fancy" style="font-size: 1.2rem; margin-right: 5px;"></i>
+                        </div>
+                        <h3 class="video-title">العربية بين يديك</h3>
+                        <p class="card-subtitle request-subtitle">الكتاب الثالث</p>
+                        <a href="downloads/كتب العربية بين يديك/الكتاب3.pdf" download class="btn btn-outline"
+                            style="color: #10b981; border-color: #10b981;">
+                            <i class="fas fa-download"></i> تحميل
+                        </a>
+                    </div>
+                    <!-- Book 4 -->
+                    <div class="video-card resource-card">
+                        <div style="color: #10b981; margin-bottom: 1rem;">
+                            <i class="fas fa-book" style="font-size: 2rem;"></i>
+                            <i class="fas fa-pen-fancy" style="font-size: 1.2rem; margin-right: 5px;"></i>
+                        </div>
+                        <h3 class="video-title">العربية بين يديك</h3>
+                        <p class="card-subtitle request-subtitle">الكتاب الرابع</p>
+                        <a href="downloads/كتب العربية بين يديك/الكتاب4.pdf" download class="btn btn-outline"
+                            style="color: #10b981; border-color: #10b981;">
+                            <i class="fas fa-download"></i> تحميل
+                        </a>
+                    </div>
+                    <!-- Book 5 -->
+                    <div class="video-card resource-card">
+                        <div style="color: #10b981; margin-bottom: 1rem;">
+                            <i class="fas fa-book" style="font-size: 2rem;"></i>
+                            <i class="fas fa-pen-fancy" style="font-size: 1.2rem; margin-right: 5px;"></i>
+                        </div>
+                        <h3 class="video-title">العربية بين يديك</h3>
+                        <p class="card-subtitle request-subtitle">الكتاب الخامس</p>
+                        <a href="downloads/كتب العربية بين يديك/الكتاب5.pdf" download class="btn btn-outline"
+                            style="color: #10b981; border-color: #10b981;">
+                            <i class="fas fa-download"></i> تحميل
+                        </a>
+                    </div>
+                    <!-- Book 6 -->
+                    <div class="video-card resource-card">
+                        <div style="color: #10b981; margin-bottom: 1rem;">
+                            <i class="fas fa-book" style="font-size: 2rem;"></i>
+                            <i class="fas fa-pen-fancy" style="font-size: 1.2rem; margin-right: 5px;"></i>
+                        </div>
+                        <h3 class="video-title">العربية بين يديك</h3>
+                        <p class="card-subtitle request-subtitle">الكتاب السادس</p>
+                        <a href="downloads/كتب العربية بين يديك/الكتاب6.pdf" download class="btn btn-outline"
+                            style="color: #10b981; border-color: #10b981;">
+                            <i class="fas fa-download"></i> تحميل
+                        </a>
+                    </div>
+                    <!-- Book 7 -->
+                    <div class="video-card resource-card">
+                        <div style="color: #10b981; margin-bottom: 1rem;">
+                            <i class="fas fa-book" style="font-size: 2rem;"></i>
+                            <i class="fas fa-pen-fancy" style="font-size: 1.2rem; margin-right: 5px;"></i>
+                        </div>
+                        <h3 class="video-title">العربية بين يديك</h3>
+                        <p class="card-subtitle request-subtitle">الكتاب السابع</p>
+                        <a href="downloads/كتب العربية بين يديك/الكتاب7.pdf" download class="btn btn-outline"
+                            style="color: #10b981; border-color: #10b981;">
+                            <i class="fas fa-download"></i> تحميل
+                        </a>
+                    </div>
+                    <!-- Book 8 -->
+                    <div class="video-card resource-card">
+                        <div style="color: #10b981; margin-bottom: 1rem;">
+                            <i class="fas fa-book" style="font-size: 2rem;"></i>
+                            <i class="fas fa-pen-fancy" style="font-size: 1.2rem; margin-right: 5px;"></i>
+                        </div>
+                        <h3 class="video-title">العربية بين يديك</h3>
+                        <p class="card-subtitle request-subtitle">الكتاب الثامن</p>
+                        <a href="downloads/كتب العربية بين يديك/الكتاب8.pdf" download class="btn btn-outline"
+                            style="color: #10b981; border-color: #10b981;">
+                            <i class="fas fa-download"></i> تحميل
+                        </a>
+                    </div>
+
+                    <!-- Al-Mumtaz Series -->
+                    <!-- Book 1 -->
+                    <div class="video-card resource-card">
+                        <div style="color: #10b981; margin-bottom: 1rem;">
+                            <i class="fas fa-book-reader" style="font-size: 2rem;"></i>
+                            <i class="fas fa-pen-fancy" style="font-size: 1.2rem; margin-right: 5px;"></i>
+                        </div>
+                        <h3 class="video-title">الممتاز في الحوارات</h3>
+                        <p class="card-subtitle request-subtitle">الجزء الأول</p>
+                        <a href="downloads/الممتاز في الحوارات اليومية/lisanarb_lnb2211.pdf" download
+                            class="btn btn-outline" style="color: #10b981; border-color: #10b981;">
+                            <i class="fas fa-download"></i> تحميل
+                        </a>
+                    </div>
+                    <!-- Book 2 -->
+                    <div class="video-card resource-card">
+                        <div style="color: #10b981; margin-bottom: 1rem;">
+                            <i class="fas fa-book-reader" style="font-size: 2rem;"></i>
+                            <i class="fas fa-pen-fancy" style="font-size: 1.2rem; margin-right: 5px;"></i>
+                        </div>
+                        <h3 class="video-title">الممتاز في الحوارات</h3>
+                        <p class="card-subtitle request-subtitle">الجزء الثاني</p>
+                        <a href="downloads/الممتاز في الحوارات اليومية/lisanarb_lnb2212.pdf" download
+                            class="btn btn-outline" style="color: #10b981; border-color: #10b981;">
+                            <i class="fas fa-download"></i> تحميل
+                        </a>
+                    </div>
+                    <!-- Book 3 -->
+                    <div class="video-card resource-card">
+                        <div style="color: #10b981; margin-bottom: 1rem;">
+                            <i class="fas fa-book-reader" style="font-size: 2rem;"></i>
+                            <i class="fas fa-pen-fancy" style="font-size: 1.2rem; margin-right: 5px;"></i>
+                        </div>
+                        <h3 class="video-title">الممتاز في الحوارات</h3>
+                        <p class="card-subtitle request-subtitle">الجزء الثالث</p>
+                        <a href="downloads/الممتاز في الحوارات اليومية/lisanarb_lnb2213.pdf" download
+                            class="btn btn-outline" style="color: #10b981; border-color: #10b981;">
+                            <i class="fas fa-download"></i> تحميل
+                        </a>
+                    </div>
+                    <!-- Book 4 -->
+                    <div class="video-card resource-card">
+                        <div style="color: #10b981; margin-bottom: 1rem;">
+                            <i class="fas fa-book-reader" style="font-size: 2rem;"></i>
+                            <i class="fas fa-pen-fancy" style="font-size: 1.2rem; margin-right: 5px;"></i>
+                        </div>
+                        <h3 class="video-title">الممتاز في الحوارات</h3>
+                        <p class="card-subtitle request-subtitle">الجزء الرابع</p>
+                        <a href="downloads/الممتاز في الحوارات اليومية/lisanarb_lnb2214.pdf" download
+                            class="btn btn-outline" style="color: #10b981; border-color: #10b981;">
+                            <i class="fas fa-download"></i> تحميل
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category 2: Kids -->
+            <div class="category-block">
+                <h3 class="category-title" style="color: var(--accent-color);">2. كتب اللغة العربية للأطفال</h3>
+                <div class="category-grid">
+                    <div class="video-card resource-card">
+                        <div style="color: #f59e0b; margin-bottom: 1rem;">
+                            <i class="fas fa-book" style="font-size: 2rem;"></i>
+                            <i class="fas fa-pen-fancy" style="font-size: 1.2rem; margin-right: 5px;"></i>
+                        </div>
+                        <h3 class="video-title">نور البيان</h3>
+                        <p class="card-subtitle request-subtitle">لتعليم القراءة وترتيل القرآن</p>
+                        <a href="downloads/noor_al_bayan.pdf" download class="btn btn-outline"
+                            style="color: #f59e0b; border-color: #f59e0b;">
+                            <i class="fas fa-download"></i> تحميل
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category 3: General -->
+            <div class="category-block">
+                <h3 class="category-title" style="color: var(--text-primary);">3. كتب عامة</h3>
+                <div class="category-grid">
+                    <div class="video-card resource-card">
+                        <i class="fas fa-book-open icon-lg" style="color: #3b82f6;"></i>
+                        <h3 class="video-title">أهم 1000 كلمة</h3>
+                        <p class="card-subtitle">الكلمات الأكثر شيوعاً</p>
+                        <button class="btn btn-outline disabled-btn" style="color: #3b82f6; border-color: #3b82f6;">
+                            قريباً
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category 4: Grammar -->
+            <div class="category-block">
+                <h3 class="category-title" style="color: #ef4444;">4. كتب النحو والصرف</h3>
+                <div class="category-grid">
+                    <div class="video-card resource-card">
+                        <i class="fas fa-scroll icon-lg" style="color: #ef4444;"></i>
+                        <h3 class="video-title">ملخص النحو</h3>
+                        <p class="card-subtitle">الجرومية للمبتدئين</p>
+                        <a href="downloads/grammar_basics.pdf" download class="btn btn-outline"
+                            style="color: #ef4444; border-color: #ef4444;">
+                            <i class="fas fa-download"></i> تحميل
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking-section">
+        <h2 class="section-title">حجز دروس أونلاين</h2>
+        <div class="form-container">
+            <p style="text-align: center; margin-bottom: 2rem; color: #64748b;">
+                املأ الاستمارة أدناه وسنتواصل معك لتحديد موعد مناسب لدرسك الأول.
+            </p>
+            <form id="bookingForm" onsubmit="return false;">
+                <div class="form-group">
+                    <label for="fullname">الاسم الرباعي</label>
+                    <input type="text" id="fullname" class="form-control" placeholder="أدخل اسمك بالكامل">
+                    <div class="error-msg" id="nameError">يرجى إدخال الاسم</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني</label>
+                    <input type="email" id="email" class="form-control" placeholder="example@gmail.com">
+                    <div class="error-msg" id="emailError">يرجى إدخال بريد إلكتروني صحيح</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">رقم الهاتف</label>
+                    <input type="tel" id="phone" class="form-control" placeholder="01xxxxxxxxx">
+                    <div class="error-msg" id="phoneError">يرجى إدخال رقم الهاتف</div>
+                </div>
+
+                <div class="form-group">
+                    <label>نوع الحجز</label>
+                    <select class="form-control">
+                        <option>درس تجريبي</option>
+                        <option>كورس كامل</option>
+                        <option>استشارة تعليمية</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn" id="submitBtn">إرسال الطلب</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" style="background-color: var(--primary-color); color: white; padding: 3rem 5%;">
+        <div class="stats-container"
+            style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 2rem; max-width: 1200px; margin: 0 auto; text-align: center;">
+            <div class="stat-item">
+                <i class="fas fa-users" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                <h3 class="counter" data-target="15420" style="font-size: 2.5rem; color: white;">0</h3>
+                <p style="font-size: 1.2rem;">زائر للموقع</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-file-download" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                <h3 class="counter" data-target="8750" style="font-size: 2.5rem; color: white;">0</h3>
+                <p style="font-size: 1.2rem;">تحميل للكتب</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-video" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                <h3 class="counter" data-target="120" style="font-size: 2.5rem; color: white;">0</h3>
+                <p style="font-size: 1.2rem;">درس فيديو</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white;">
+                <i class="fas fa-book-open"></i>
+                <span>Arabic for All</span>
+            </div>
+            <p>منصة تعليمية رائدة لتعليم اللغة العربية لجميع المستويات.</p>
+            <div class="social-links">
+                <a href="https://youtube.com/channel/UCNpKF8v4zKUcC-LeOqfocPw" target="_blank"><i
+                        class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            <div class="copyright">
+                &copy; 2024 Arabic for All. جميع الحقوق محفوظة.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
